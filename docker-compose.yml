@@ -23,6 +23,7 @@ services:
     volumes:
       - ./data:/data
       - ./letsencrypt:/etc/letsencrypt
+      - ./www:/data/www
 
     networks:
       - nodenet
