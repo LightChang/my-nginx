@@ -1,14 +1,15 @@
 {
-  "name": "my-nginx",
-  "version": "1.0.0",
-  "description": "",
+  "name": "npm-static-site-manager",
+  "version": "2.0.0",
+  "description": "自動透過 NPM API 管理靜態網站，讓 Nginx 直接處理靜態檔案",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "express": "^4.19.2"
-  }
+  "license": "ISC"
 }
